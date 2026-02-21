@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="dark-theme">
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <svg viewBox="0 0 24 24" width="28" height="28"
+                    style="vertical-align: middle; margin-right: 10px; color: var(--accent-color);">
+                    <path fill="currentColor"
+                        d="M12,2A2,2 0 0,0 10,4A2,2 0 0,0 10.4,5.25C8.42,5.77 7,7.54 7,9.65V15.5C7,17.93 8.97,19.9 11.4,19.9C13.84,19.9 15.8,17.93 15.8,15.5V13.5H13.8V15.5C13.8,16.82 12.72,17.9 11.4,17.9C10.08,17.9 9,16.82 9,15.5V9.65C9,8.32 10.08,7.25 11.4,7.25C12.72,7.25 13.8,8.32 13.8,9.65V11.5H15.8V9.65C15.8,7.54 14.38,5.77 12.4,5.25C12.8,5.08 13.08,4.7 13.15,4.25L13.1,4.25C13.05,3.15 12.2,2.25 11.1,2.05L11,2H12M11,4A1,1 0 0,1 12,5A1,1 0 0,1 11,6A1,1 0 0,1 10,5A1,1 0 0,1 11,4M13,20V22H15V20H13M17,20V22H19V20H17M13,11V13H15V11H13M17,11V13H19V11H17Z" />
+                </svg>
+                <span class="gradient-text">DokterAI ku</span>
+            </div>
+            <div class="status-indicator">
+                <span class="dot"></span> Online
+            </div>
+        </header>
+
+        <main id="chat-window">
+            <div class="message system">
+                <div class="message-content">Halo selamat datang, apakah ada masalah tentang kesehatan yang ingin anda
+                    tanyakan?</div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="input-container">
+                <textarea id="user-input" placeholder="Type a message..." rows="1"></textarea>
+                <button id="send-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
